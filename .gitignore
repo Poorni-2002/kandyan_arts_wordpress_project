@@ -1,0 +1,45 @@
+# WordPress Core
+/wp-admin/
+/wp-includes/
+/wp-content/index.php
+/wp-content/languages/
+/wp-content/upgrade/
+
+# WordPress Config
+wp-config.php
+wp-config-local.php
+
+# Database
+*.sql
+*.sqlite
+
+# Logs
+*.log
+error_log
+access_log
+
+# Cache
+/wp-content/cache/
+/wp-content/w3tc-config/
+
+# Uploads (optional - uncomment if you don't want to track media)
+# /wp-content/uploads/
+
+# Third-party plugins (optional)
+/wp-content/plugins/akismet/
+/wp-content/plugins/hello-dolly/
+
+# Node modules (if using build tools)
+node_modules/
+npm-debug.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
